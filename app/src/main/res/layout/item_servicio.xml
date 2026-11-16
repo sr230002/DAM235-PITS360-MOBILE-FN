@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Blueprint C6 ListItem instOf Servicio=*: lead oil_barrel 22x22, columna con
+     nombre (13/700) y meta ("~45 min • Incluye 4 cuartos", 11), precio a la
+     derecha y chevron_right SOLO en las filas =Express (416:3063 / 416:3064). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="10dp">
+
+    <ImageView
+        android:id="@+id/iv_servicio"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_avatar"
+        android:backgroundTint="@color/bg_surface"
+        android:contentDescription="@string/detalle_taller_servicio_foto_desc"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_oil_barrel"
+        app:tint="@color/action_primary" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_servicio_nombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cambio de Aceite Sintético y Filtro"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_servicio_meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="~45 min · Incluye 4 cuartos"
+            android:textColor="@color/text_muted"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_servicio_precio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$45.00"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/iv_servicio_chevron"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_chevron_right"
+        android:visibility="gone"
+        app:tint="@color/text_muted" />
+
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/c1_home" android:icon="@drawable/ic_home" android:title="Inicio" />
+    <item android:id="@+id/c2_garaje" android:icon="@drawable/ic_directions_car" android:title="Garaje" />
+    <item android:id="@+id/c8_mis_ordenes" android:icon="@drawable/ic_calendar_month" android:title="Citas" />
+    <item android:id="@+id/c5_directorio" android:icon="@drawable/ic_build" android:title="Talleres" />
+    <item android:id="@+id/c10_perfil" android:icon="@drawable/ic_person" android:title="Perfil" />
+</menu>

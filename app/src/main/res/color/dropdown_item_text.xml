@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texto de fila de dropdown. Seleccionada = accion oscura/ambar; el resto
+     text_primary. Contraste AA en ambos temas (ver spec). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:color="@color/text_action_strong"
+        android:state_activated="true" />
+    <item android:color="@color/text_primary" />
+</selector>

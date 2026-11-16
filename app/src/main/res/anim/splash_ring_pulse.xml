@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pulso del anillo (diseño Figma pulse-ring 4s ease-in-out): ciclo 2s ida + 2s vuelta -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="2000"
+    android:interpolator="@android:anim/accelerate_decelerate_interpolator"
+    android:repeatCount="infinite"
+    android:repeatMode="reverse">
+    <scale
+        android:fromXScale="0.96"
+        android:fromYScale="0.96"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:toXScale="1.04"
+        android:toYScale="1.04" />
+    <alpha
+        android:fromAlpha="0.6"
+        android:toAlpha="0.25" />
+</set>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Check del tecnico: visible solo con la fila activada, sin codigo extra en el adapter. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/action_primary" android:state_activated="true" />
+    <item android:color="@android:color/transparent" />
+</selector>

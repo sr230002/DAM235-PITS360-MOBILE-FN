@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Symbols Outlined: pin_drop -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/icon_default"
+        android:pathData="M12,2C9.24,2 7,4.24 7,7c0,5.12 5,13 5,13s5,-7.88 5,-13c0,-2.76 -2.24,-5 -5,-5zM12,11.5c-2.49,0 -4.5,-2.01 -4.5,-4.5S9.51,2.5 12,2.5 16.5,4.51 16.5,7s-2.01,4.5 -4.5,4.5z" />
+</vector>

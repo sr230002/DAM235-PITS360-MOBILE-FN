@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- NewApi silenciado: los attrs android:* de API 28 (textFontWeight) y API 31 (splash)
+         se ignoran en versiones menores, no crashean. android:textStyle cubre los viejos. -->
+    <style name="Theme.Pits360" parent="Theme.Material3.DayNight.NoActionBar" tools:ignore="NewApi">
+        <item name="android:windowBackground">@color/bg_app</item>
+        <item name="colorPrimary">@color/action_primary</item>
+        <item name="colorOnPrimary">@color/text_on_action</item>
+        <item name="colorError">@color/status_danger</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- Splash del SO: icono completo de marca (squircle naranja + tuerca blanca
+             + badge navy, ic_splash_brand) sobre el fondo del tema. El circulo del
+             SO se pinta con el color del fondo para no duplicar contorno.
+             Unprefixed = core-splashscreen (API 24-30, con installSplashScreen en
+             MainActivity); android: = nativo API 31+. -->
+        <item name="windowSplashScreenBackground">@color/bg_app</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_brand</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/bg_app</item>
+        <!-- API 31+ lee los attrs con prefijo android: (splash del SO). En minSdk 24 se ignoran. -->
+        <item name="android:windowSplashScreenBackground">@color/bg_app</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_brand</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/bg_app</item>
+    </style>
+
+    <!-- Contenedores del time picker en naranja de marca (por defecto M3 los
+         pinta lavanda/rosa). -->
+    <style name="ThemeOverlay.Pits360.TimePicker" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimaryContainer">@color/action_accent</item>
+        <item name="colorOnPrimaryContainer">@color/text_action_subtle</item>
+        <item name="colorSecondaryContainer">@color/action_accent</item>
+        <item name="colorOnSecondaryContainer">@color/text_action_subtle</item>
+        <item name="colorTertiaryContainer">@color/action_accent</item>
+        <item name="colorOnTertiaryContainer">@color/text_action_subtle</item>
+        <item name="colorSurfaceContainerHigh">@color/bg_surface</item>
+        <item name="colorSurfaceContainerHighest">@color/bg_subtle</item>
+    </style>
+
+    <style name="Pits360.NavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="TextAppearance.Pits360.Tab" parent="TextAppearance.Material3.LabelLarge" tools:ignore="NewApi">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/tab_text_active</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textFontWeight">700</item>
+    </style>
+
+    <!-- TextAppearance -->
+    <style name="TextAppearance.Pits360.Display" parent="TextAppearance.Material3.BodyLarge" tools:ignore="NewApi">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">36sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textFontWeight">800</item>
+    </style>
+
+    <style name="TextAppearance.Pits360.Title" parent="TextAppearance.Material3.BodyLarge" tools:ignore="NewApi">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textFontWeight">700</item>
+    </style>
+
+    <style name="TextAppearance.Pits360.TitleSmall" parent="TextAppearance.Material3.BodyLarge" tools:ignore="NewApi">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_strong</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:letterSpacing">0.07</item>
+    </style>
+
+    <style name="TextAppearance.Pits360.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- 16sp: filas de dropdown y textos de cuerpo largo. -->
+    <style name="TextAppearance.Pits360.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Pits360.Label" parent="TextAppearance.Material3.BodyLarge" tools:ignore="NewApi">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textFontWeight">700</item>
+    </style>
+
+    <style name="TextAppearance.Pits360.Caption" parent="TextAppearance.Material3.BodyLarge" tools:ignore="NewApi">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textFontWeight">500</item>
+    </style>
+</resources>

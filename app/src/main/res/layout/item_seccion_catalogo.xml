@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cabecera de seccion del blueprint D6 (d6:364-375 y 488-499). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <View
+        android:id="@+id/v_barra"
+        android:layout_width="8dp"
+        android:layout_height="16dp"
+        android:background="@drawable/bg_avatar"
+        android:backgroundTint="@color/action_primary" />
+
+    <TextView
+        android:id="@+id/tv_seccion_titulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"
+        android:text="@string/adm6_sec_express"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_seccion_precio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_button_secondary"
+        android:backgroundTint="@color/bg_app"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="2dp"
+        android:text="@string/adm6_precio_fijo"
+        android:textColor="@color/text_muted"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_seccion_items"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="@string/adm6_items_express"
+        android:textColor="@color/text_placeholder"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

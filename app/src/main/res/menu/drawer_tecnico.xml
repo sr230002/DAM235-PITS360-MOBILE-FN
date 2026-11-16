@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/tecnicoOrdenesFragment" android:icon="@drawable/ic_assignment" android:title="Ordenes" />
+    <item android:id="@id/tecnicoPerfilFragment" android:icon="@drawable/ic_person" android:title="Perfil" />
+    <item android:id="@+id/nav_tema" android:icon="@drawable/ic_settings" android:title="Tema oscuro" />
+    <item android:id="@+id/menu_cerrar_sesion" android:icon="@drawable/ic_logout" android:title="@string/perfil_cerrar_sesion" />
+</menu>

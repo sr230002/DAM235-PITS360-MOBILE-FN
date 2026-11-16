@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background -->
+    <color name="bg_app">#FFFFFF</color>
+    <color name="bg_surface">#F8FAFC</color>
+    <color name="bg_strong">#1F2937</color>
+    <color name="bg_subtle">#F3F4F6</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_muted_strong">#475569</color>
+    <color name="text_strong">#1F2937</color>
+    <color name="text_label">#334155</color>
+    <color name="text_placeholder">#94A3B8</color>
+    <color name="text_footer">#9CA3AF</color>
+    <color name="text_on_action">#FFFFFF</color>
+    <color name="text_on_warning">#78350C</color>
+    <color name="text_action_subtle">#9A3412</color>
+    <color name="text_action_strong">#C2410C</color>
+    <color name="text_nav_muted">#333D55</color>
+    <color name="text_avatar">#FB923C</color>
+    <color name="text_badge">#C2410C</color>
+    <color name="text_warning">#92400E</color>
+    <color name="text_warning_strong">#B45309</color>
+    <color name="text_success">#047857</color>
+    <color name="text_success_strong">#055E45</color>
+    <color name="text_success_vivid">#059669</color>
+    <color name="text_success_light">#34D399</color>
+    <color name="text_info">#0369A1</color>
+    <color name="text_info_strong">#1D4ED8</color>
+    <color name="text_info_light">#38BDF8</color>
+
+    <!-- Action -->
+    <color name="action_primary">#F97316</color>
+    <color name="action_pressed">#EA580C</color>
+    <color name="action_subtle">#FFF7ED</color>
+    <color name="action_accent">#FED7AA</color>
+
+    <!-- Status -->
+    <color name="status_info">#2563EB</color>
+    <color name="status_info_bg">#EFF6FF</color>
+    <color name="status_info_accent">#BFDBFE</color>
+    <color name="status_info_accent_strong">#0EA5E9</color>
+    <color name="status_info_bg_light">#F0F9FF</color>
+    <color name="status_info_soft">#BAE6FD</color>
+    <color name="status_success">#16A34A</color>
+    <color name="status_success_bg">#F0FDF4</color>
+    <color name="status_success_accent">#A7F3D0</color>
+    <color name="status_success_emerald">#10B981</color>
+    <color name="status_success_bg_alt">#ECFDF5</color>
+    <color name="status_warning">#F59E0B</color>
+    <color name="status_warning_bg">#FFFBEB</color>
+    <color name="status_warning_accent">#FBBF24</color>
+    <color name="status_warning_soft">#FDE68A</color>
+    <color name="status_warning_bg_soft">#FEF3C7</color>
+    <color name="status_danger">#991B1B</color>
+    <color name="status_danger_bg">#FEF2F2</color>
+    <color name="status_sky">#0EA5E9</color>
+
+    <!-- Tabs y filtros de Mis citas -->
+    <color name="tab_indicator">#FF6B00</color>
+    <color name="tab_text_active">@color/text_primary</color>
+    <color name="tab_text_inactive">@color/text_muted</color>
+    <color name="chip_inactive_border">@color/border_default</color>
+    <color name="chip_inactive_text">@color/text_muted</color>
+
+    <!-- Border -->
+    <color name="border_default">#E2E8F0</color>
+    <color name="border_input">#CBD5E1</color>
+    <color name="border_divider">#F1F5F9</color>
+    <color name="border_warning_badge">#FED7AA</color>
+    <color name="border_danger_badge">#FCA5A5</color>
+    <color name="border_action_subtle">#FED7AA</color>
+    <color name="border_action_ghost">#FDBA74</color>
+
+    <!-- Fill -->
+    <color name="fill_muted">#94A3B8</color>
+
+    <!-- Sombra/chip sobre foto: oscuro fijo, legible en tema claro y oscuro -->
+    <color name="bg_scrim">#66000000</color>
+
+    <!-- Badge del logo: circulo navy fijo (no cambia en dark mode) -->
+    <color name="badge_circle">#0F172A</color>
+
+    <!-- Icon -->
+    <color name="icon_default">#1C1B1F</color>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SelectCard/PayMethod =Selected (d5-pay-sel): action/subtle + borde action/primary de 2. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/action_subtle" />
+    <corners android:radius="12dp" />
+    <stroke android:width="2dp" android:color="@color/action_primary" />
+</shape>

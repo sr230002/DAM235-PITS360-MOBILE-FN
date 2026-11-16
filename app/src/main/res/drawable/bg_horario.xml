@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Blueprint C7b TimeSlot: =Available 161x36 relleno color/bg/surface SIN borde;
+     =Selected 161x36 relleno color/action/primary + borde del mismo color, radio 8. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/action_primary" />
+            <corners android:radius="8dp" />
+            <stroke android:width="1dp" android:color="@color/action_primary" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg_surface" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+</selector>

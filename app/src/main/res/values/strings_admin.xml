@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Strings exclusivos del area ADMIN (D1-D7).
+    strings.xml esta en manos de otro agente: este archivo es el unico lugar donde el
+    admin puede anadir copy. Texto copiado VERBATIM de los blueprints en
+    pits360-v2-space/figma/html/screens/04-admin/ (incluidas las erratas documentadas:
+    "Configuracion" y "Agregar Tecnico" sin tilde, "Sede  Principal" con doble espacio).
+-->
+<resources>
+
+    <!-- D1 Dashboard -->
+    <string name="adm_ver_todas_citas">Ver todas (0)</string>
+
+    <!-- D3 Ordenes Admin -->
+    <string name="adm_ordenes_buscar">Buscar por OT, placa o cliente...</string>
+    <string name="adm_ordenes_f_todas">Todas (18)</string>
+    <string name="adm_ordenes_f_recibido">Recibido (4)</string>
+    <string name="adm_ordenes_f_asignada">Asignada</string>
+    <string name="adm_ordenes_f_en_proceso">En Proceso (7)</string>
+    <string name="adm_ordenes_f_finalizado">Finalizado (5)</string>
+    <string name="adm_ordenes_f_entregado">Entregado (2)</string>
+    <string name="adm_ordenes_fab">Nueva OT desde Cita</string>
+    <string name="adm_ordenes_cliente_etq" translatable="false">Cliente:</string>
+    <string name="adm_filtros">Filtros</string>
+
+    <!-- D4 Detalle OT Admin (blueprint D4-Detalle-OT-Admin) -->
+    <string name="adm4_title">OT-4892</string>
+    <string name="adm4_veh_meta">—</string>
+    <string name="adm4_veh_bahia">Bahía Hidráulica Norte • Elevador Principal</string>
+    <string name="adm4_cli_tipo">Cliente Particular • Flota</string>
+    <string name="adm4_flujo_tit">Flujo de Taller</string>
+    <string name="adm4_flujo_paso">Paso 2 de 4</string>
+    <string name="adm4_flujo_estimado">Estimado: 12:15 PM</string>
+    <string name="adm4_hito_recibido">Recibido</string>
+    <string name="adm4_hito_recibido_hora">10:30 AM</string>
+    <string name="adm4_hito_recibido_nota">Recepción de unidad y firma de ingreso completada en app.</string>
+    <string name="adm4_hito_activo">En Proceso • Activo</string>
+    <string name="adm4_hito_activo_nota">Servicio en rampa: Cambio de aceite y filtros de cabina/motor.</string>
+    <string name="adm4_hito_finalizado">Finalizado</string>
+    <string name="adm4_hito_finalizado_nota">Control de calidad e inspección 21 puntos multipunto.</string>
+    <string name="adm4_hito_entregado">Entregado</string>
+    <string name="adm4_hito_entregado_nota">Liquidación, comprobante de pago y entrega de llaves.</string>
+    <!-- Estado local tras confirmar el pago en D5: el pie de la hoja promete que la OT
+         pasa a Entregada, asi que el flujo se cierra en 4 de 4. -->
+    <string name="adm4_flujo_paso_4">Paso 4 de 4</string>
+    <string name="adm4_hito_entregado_ok">Completado</string>
+    <string name="adm4_tec_tit">TÉCNICO ASIGNADO</string>
+    <string name="adm4_tec_reasignar">Reasignar</string>
+    <string name="adm4_tec_rol">Técnico Mecánico • Bahía 02</string>
+    <string name="adm4_tec_master">Master</string>
+    <string name="adm4_rep_tit">Repuestos &amp; Insumos</string>
+    <string name="adm4_rep_items">2 items cargados</string>
+    <string name="adm4_rep_1_nombre">Aceite Sintético 5W-30 (4 cuartos)</string>
+    <string name="adm4_rep_1_det">—</string>
+    <string name="adm4_rep_1_precio">$30.00</string>
+    <string name="adm4_rep_2_nombre">Filtro de Aceite Original</string>
+    <string name="adm4_rep_2_det">OEM #90915-YZZD2 • Instalado</string>
+    <string name="adm4_rep_2_precio">$12.50</string>
+    <string name="adm4_rep_sub">Subtotal repuestos e insumos</string>
+    <string name="adm4_rep_sub_precio">$42.50</string>
+    <string name="adm4_fin_tit">RESUMEN FINANCIERO</string>
+    <string name="adm4_fin_repuestos">Repuestos e insumos (2 items)</string>
+    <string name="adm4_fin_mano">Mano de obra especializada</string>
+    <string name="adm4_fin_mano_precio">$15.00</string>
+    <string name="adm4_fin_total">Total OT</string>
+    <string name="adm4_fin_iva">IVA incluido (13%)</string>
+    <string name="adm4_fin_total_precio">$57.50</string>
+    <string name="adm4_snack_avanzar">Hito avanzado a Finalizado</string>
+    <string name="adm4_snack_pausar">Servicio pausado en rampa</string>
+
+    <!-- D5 Pago Manual Sheet -->
+    <string name="adm5_subtitulo">Cobro y liquidación de orden técnica</string>
+    <string name="adm5_total_cobrar">TOTAL A COBRAR</string>
+    <string name="adm5_ot_resumen">OT-4892</string>
+    <string name="adm5_cliente_resumen">—</string>
+    <string name="adm5_vehiculo_resumen">—</string>
+    <string name="adm5_monto_label">Monto recibido o acordado</string>
+    <string name="adm5_total_exacto">Total exacto</string>
+    <!-- SelectCard/PayMethod apila titulo y subtitulo en dos lineas (d5:373-397) -->
+    <string name="adm5_metodo_efectivo">Efectivo</string>
+    <string name="adm5_metodo_efectivo_sub">Ventanilla</string>
+    <string name="adm5_metodo_transferencia">Transferencia</string>
+    <string name="adm5_metodo_transferencia_sub">Bancaria</string>
+    <string name="adm5_footer">Al confirmar, la OT se marcará automáticamente como Entregada</string>
+    <string name="adm5_confirmado">Pago confirmado · %1$s · $%2$.2f</string>
+
+    <!-- Hoja de cancelacion de OT -->
+    <string name="cancelar_ot_title">Cancelar orden</string>
+    <string name="cancelar_ot_sub">OT %1$s</string>
+    <string name="cancelar_ot_irreversible">Esta acción no se puede deshacer. La orden dejará de estar activa.</string>
+    <string name="cancelar_ot_cancelando">Cancelando…</string>
+    <string name="cancelar_ot_exito">Orden cancelada</string>
+    <string name="cancelar_ot_volver">Volver</string>
+
+    <!-- D6 Catalogo -->
+    <string name="adm6_buscar">Buscar por servicio, categoría o código...</string>
+    <string name="adm6_f_todos">Todos</string>
+    <string name="adm6_f_express">Express</string>
+    <string name="adm6_f_diagnosticos">Diagnósticos</string>
+    <!-- Contadores de los filtros: FRAME pelado junto a la etiqueta (d6:347-360) -->
+    <string name="adm6_cont_todos" translatable="false">5</string>
+    <string name="adm6_cont_express" translatable="false">3</string>
+    <string name="adm6_cont_diagnosticos" translatable="false">2</string>
+    <string name="adm6_sec_express">SERVICIOS EXPRESS</string>
+    <string name="adm6_sec_diagnosticos">DIAGNÓSTICOS COMPUTARIZADOS</string>
+    <string name="adm6_precio_fijo">Precio Fijo</string>
+    <string name="adm6_precio_estimado">Precio Estimado</string>
+    <string name="adm6_items_express" translatable="false">3 items</string>
+    <string name="adm6_items_diagnosticos" translatable="false">2 items</string>
+    <string name="adm6_activo">Activo</string>
+    <string name="adm6_fab">Agregar Servicio</string>
+    <string name="adm6_nombre">Alineación y Balanceo Láser</string>
+    <string name="adm6_descripcion">Calibración computarizada 4 ruedas</string>
+    <string name="adm6_precio">$30.00</string>
+    <string name="adm6_duracion">~40 min</string>
+    <!-- El blueprint escribe la duracion con prefijo "~" (d6 cards) -->
+    <string name="adm6_duracion_min" translatable="false">~%1$d min</string>
+    <string name="adm6_dialog_nombre_hint">Nombre del servicio</string>
+    <string name="adm6_snack_agregado">Servicio agregado: %s</string>
+    <string name="adm6_dialogo_tit">Agregar Servicio</string>
+    <string name="adm6_dialogo_guardar">Guardar</string>
+    <string name="adm6_dialogo_cancelar">Cancelar</string>
+    <string name="adm6_err_nombre">Ingresa el nombre del servicio</string>
+
+    <!-- D7 Configuracion (blueprint verbatim: "Configuracion" y "Agregar Tecnico" SIN tilde) -->
+    <string name="adm7_title">Configuración del taller</string>
+    <string name="adm7_estado_tit">ESTADO DEL SISTEMA</string>
+    <string name="adm7_estado_val">Abierto / Operativo</string>
+    <string name="adm7_taller_nombre">—</string>
+    <string name="adm7_taller_foto">Foto del taller</string>
+    <string name="adm7_taller_sub">Mecánica General y Diagnóstico Computarizado</string>
+    <string name="adm7_sede">Sede  Principal</string>
+    <string name="adm7_direccion">Av. Roosevelt Norte #1420, San Salvador</string>
+    <string name="adm7_telefono">+503 2245-8900</string>
+    <string name="adm7_horarios">Lun - Vie: 08:00 - 18:00 · Sáb: 08:00 - 13:00</string>
+    <string name="adm7_editar">Editar</string>
+    <string name="adm7_equipo_tit">Equipo de Técnicos</string>
+    <string name="adm7_activos">3 activos</string>
+    <string name="adm7_tec_1_nombre">Roberto Alvarado</string>
+    <string name="adm7_tec_1_esp">Mecánica General y Diagnóstico</string>
+    <string name="adm7_tec_1_estado">Bahía 02 · Activo</string>
+    <string name="adm7_tec_2_nombre">David López</string>
+    <string name="adm7_tec_2_esp">Sistemas Eléctricos e Inyección</string>
+    <string name="adm7_tec_2_estado">Bahía 04 · Activo</string>
+    <string name="adm7_tec_3_nombre">Marcos Guillén</string>
+    <string name="adm7_tec_3_esp">Enderezado, Pintura y Frenos</string>
+    <string name="adm7_tec_3_estado">Patio de rampa · Activo</string>
+    <string name="adm7_agregar_tecnico">Agregar Tecnico</string>
+    <string name="adm7_footer_1">Términos de servicio y licencias</string>
+    <string name="adm7_footer_2">Pits360 Admin v2.4 · Sistema de Taller Industrial</string>
+    <string name="adm7_snack_agregar">Agregar Tecnico</string>
+    <string name="adm7_snack_editar_tec">Editar: %s</string>
+    <string name="adm7_snack_eliminar_tec">Eliminar: %s</string>
+    <string name="adm7_snack_editar_taller">Editar ficha del taller</string>
+
+    <!-- Selector de tecnico (bottom_sheet_tecnicos) -->
+    <string name="adm4_tec_sheet_cerrar">Cerrar</string>
+
+    <!-- Tecnicos del admin (drawer) -->
+    <string name="adm_tec_buscar">Buscar por nombre o email...</string>
+
+    <!-- D2 Solicitudes: cache de otro taller, el backend responde 403 -->
+    <string name="adm_solicitud_sin_permiso">No tienes permiso sobre esta cita (pertenece a otro taller)</string>
+    <string name="admin_form_datos_personales">Datos personales</string>
+    <string name="admin_form_asignacion">Asignación</string>
+    <string name="admin_form_taller">Taller asignado</string>
+    <string name="admin_hora_inicio">Hora de inicio</string>
+    <string name="admin_hora_fin">Hora de fin</string>
+
+</resources>

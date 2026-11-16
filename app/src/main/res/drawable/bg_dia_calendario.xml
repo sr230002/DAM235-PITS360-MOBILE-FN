@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Blueprint C7b I416:3186;237:2393: dia seleccionado, disco 32x32 de
+     color/status/warning con sombra medida 0 1 2 rgba(249,115,22,0.30). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/status_warning" />
+</shape>

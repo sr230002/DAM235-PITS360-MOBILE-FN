@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shape del badge del logo: circulo navy con anillo blanco (Figma 7:159/7:161).
+     Navy fijo (NO text_primary): en dark mode text_primary vale blanco y el badge
+     quedaba blanco sobre fondo navy con la llave blanca invisible. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/badge_circle" />
+    <stroke android:width="2dp" android:color="#FFFFFF" />
+</shape>

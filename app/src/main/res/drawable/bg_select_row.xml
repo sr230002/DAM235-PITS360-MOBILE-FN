@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fila seleccionable del selector de tecnicos: el estado lo marca View.setActivated(true). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_select_row_on" android:state_activated="true" />
+    <item android:drawable="@android:color/transparent" />
+</selector>

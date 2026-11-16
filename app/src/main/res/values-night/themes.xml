@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Pits360" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Colors inherited from values-night/colors.xml -->
+        <item name="android:windowBackground">@color/bg_app</item>
+        <item name="colorPrimary">@color/action_primary</item>
+        <item name="colorOnPrimary">@color/text_on_action</item>
+        <item name="colorError">#F87171</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- Mismos 3 attrs que en values/themes.xml: icono completo de marca
+             (ic_splash_brand) sobre el fondo del tema dark (#1E293B). Sin ellos
+             el launch surface vuelve a pintar el icono del launcher. -->
+        <item name="windowSplashScreenBackground">@color/bg_app</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_brand</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/bg_app</item>
+        <item name="android:windowSplashScreenBackground">@color/bg_app</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_brand</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/bg_app</item>
+    </style>
+
+    <!-- Mismo overlay que en values, pero text_action_strong night (#FDBA74)
+         no contrasta sobre action_accent; se usa el ambar oscuro de la app. -->
+    <style name="ThemeOverlay.Pits360.TimePicker" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimaryContainer">@color/status_warning_soft</item>
+        <item name="colorOnPrimaryContainer">@color/text_action_strong</item>
+        <item name="colorSecondaryContainer">@color/status_warning_soft</item>
+        <item name="colorOnSecondaryContainer">@color/text_action_strong</item>
+        <item name="colorTertiaryContainer">@color/status_warning_soft</item>
+        <item name="colorOnTertiaryContainer">@color/text_action_strong</item>
+        <item name="colorSurfaceContainerHigh">@color/bg_subtle</item>
+        <item name="colorSurfaceContainerHighest">@color/bg_subtle</item>
+    </style>
+</resources>

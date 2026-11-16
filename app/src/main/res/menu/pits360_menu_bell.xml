@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Blueprint: TopAppBar trail = notifications_unread (17x20), a la derecha -->
+    <item
+        android:id="@+id/action_notificaciones"
+        android:contentDescription="@string/cd_notificaciones"
+        android:icon="@drawable/ic_notifications_unread"
+        android:title="@string/cd_notificaciones"
+        app:iconTint="@color/icon_default"
+        app:showAsAction="always" />
+
+</menu>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- ids = destinos del nav_graph: el listener navega directo -->
+    <item android:id="@id/homeFragment" android:icon="@drawable/ic_home" android:title="Inicio" />
+    <item android:id="@id/garajeFragment" android:icon="@drawable/ic_directions_car" android:title="Garaje" />
+    <item android:id="@id/misCitasFragment" android:icon="@drawable/ic_calendar_month" android:title="Citas" />
+    <item android:id="@id/directorioFragment" android:icon="@drawable/ic_build" android:title="Talleres" />
+    <item android:id="@+id/mapFragment" android:icon="@drawable/ic_location_on" android:title="Mapa del proyecto" />
+    <item android:id="@id/perfilClienteFragment" android:icon="@drawable/ic_person" android:title="Perfil" />
+    <item android:id="@+id/nav_tema" android:icon="@drawable/ic_settings" android:title="Tema oscuro" />
+    <item android:id="@+id/menu_cerrar_sesion" android:icon="@drawable/ic_logout" android:title="@string/perfil_cerrar_sesion" />
+</menu>

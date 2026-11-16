@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.dramos.pits360.ui.auth.SplashFragment"
+        android:label="Splash" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.dramos.pits360.ui.auth.LoginFragment"
+        android:label="Login" />
+
+    <fragment
+        android:id="@+id/registroFragment"
+        android:name="com.dramos.pits360.ui.auth.RegistroFragment"
+        android:label="Registro" />
+
+    <fragment
+        android:id="@+id/roleFragment"
+        android:name="com.dramos.pits360.ui.role.RoleFragment"
+        android:label="Role" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.dramos.pits360.ui.cliente.HomeFragment"
+        android:label="Inicio">
+        <action
+            android:id="@+id/action_homeFragment_to_garajeFragment"
+            app:destination="@id/garajeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_directorioFragment"
+            app:destination="@id/directorioFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_misCitasFragment"
+            app:destination="@id/misCitasFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_mapFragment"
+            app:destination="@id/mapFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_reservaPaso1Fragment"
+            app:destination="@id/reservaPaso1Fragment" />
+    </fragment>
+
+    <!-- Task 22 Mapa de talleres -->
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.dramos.pits360.ui.cliente.MapFragment"
+        android:label="Mapa">
+        <argument
+            android:name="tallerId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/garajeFragment"
+        android:name="com.dramos.pits360.ui.cliente.GarajeFragment"
+        android:label="Garaje">
+        <action
+            android:id="@+id/action_garajeFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_garajeFragment_to_detalleVehiculoFragment"
+            app:destination="@id/detalleVehiculoFragment" />
+        <action
+            android:id="@+id/action_garajeFragment_to_anadirVehiculoFragment"
+            app:destination="@id/anadirVehiculoFragment" />
+        <action
+            android:id="@+id/action_garajeFragment_to_reservaPaso1Fragment"
+            app:destination="@id/reservaPaso1Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detalleVehiculoFragment"
+        android:name="com.dramos.pits360.ui.cliente.DetalleVehiculoFragment"
+        android:label="Detalle Vehículo">
+        <argument
+            android:name="vehiculoId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_detalleVehiculoFragment_to_reservaPaso1Fragment"
+            app:destination="@id/reservaPaso1Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/anadirVehiculoFragment"
+        android:name="com.dramos.pits360.ui.cliente.AnadirVehiculoFragment"
+        android:label="Añadir Vehículo" />
+
+    <!-- C5 Directorio -->
+    <fragment
+        android:id="@+id/directorioFragment"
+        android:name="com.dramos.pits360.ui.cliente.DirectorioFragment"
+        android:label="Talleres">
+        <action
+            android:id="@+id/action_directorioFragment_to_detalleTallerFragment"
+            app:destination="@id/detalleTallerFragment" />
+        <action
+            android:id="@+id/action_directorioFragment_to_reservaPaso1Fragment"
+            app:destination="@id/reservaPaso1Fragment" />
+    </fragment>
+
+    <!-- C6 Detalle Taller -->
+    <fragment
+        android:id="@+id/detalleTallerFragment"
+        android:name="com.dramos.pits360.ui.cliente.DetalleTallerFragment"
+        android:label="Detalle Taller">
+        <argument
+            android:name="tallerId"
+            app:argType="string" />
+        <argument
+            android:name="servicioId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <action
+            android:id="@+id/action_detalleTallerFragment_to_reservaPaso1Fragment"
+            app:destination="@id/reservaPaso1Fragment" />
+        <action
+            android:id="@+id/action_detalleTallerFragment_to_mapFragment"
+            app:destination="@id/mapFragment" />
+    </fragment>
+
+    <!-- C7a Reserva Paso 1 -->
+    <fragment
+        android:id="@+id/reservaPaso1Fragment"
+        android:name="com.dramos.pits360.ui.cliente.ReservaPaso1Fragment"
+        android:label="Reserva Paso 1">
+        <argument
+            android:name="tallerId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="servicioId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="vehiculoId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="fecha"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <action
+            android:id="@+id/action_reservaPaso1Fragment_to_reservaPaso2Fragment"
+            app:destination="@id/reservaPaso2Fragment" />
+        <action
+            android:id="@+id/action_reservaPaso1Fragment_to_anadirVehiculoFragment"
+            app:destination="@id/anadirVehiculoFragment" />
+        <action
+            android:id="@+id/action_reservaPaso1Fragment_to_directorioFragment"
+            app:destination="@id/directorioFragment"
+            app:popUpTo="@id/reservaPaso1Fragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- C7b Reserva Paso 2 -->
+    <fragment
+        android:id="@+id/reservaPaso2Fragment"
+        android:name="com.dramos.pits360.ui.cliente.ReservaPaso2Fragment"
+        android:label="Reserva Paso 2">
+        <argument
+            android:name="tallerId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="servicioId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="vehiculoId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="fecha"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="hora"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <action
+            android:id="@+id/action_reservaPaso2Fragment_to_reservaPaso3Fragment"
+            app:destination="@id/reservaPaso3Fragment" />
+    </fragment>
+
+    <!-- C7c Reserva Paso 3 -->
+    <fragment
+        android:id="@+id/reservaPaso3Fragment"
+        android:name="com.dramos.pits360.ui.cliente.ReservaPaso3Fragment"
+        android:label="Reserva Paso 3">
+        <argument
+            android:name="tallerId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="servicioId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="vehiculoId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="fecha"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="hora"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <action
+            android:id="@+id/action_reservaPaso3Fragment_to_misCitasFragment"
+            app:destination="@id/misCitasFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- C8b Mis Citas -->
+    <fragment
+        android:id="@+id/misCitasFragment"
+        android:name="com.dramos.pits360.ui.cliente.MisCitasFragment"
+        android:label="Mis citas">
+        <argument
+            android:name="tab"
+            android:defaultValue="citas"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_misCitasFragment_to_citaDetalleFragment"
+            app:destination="@id/citaDetalleFragment" />
+        <action
+            android:id="@+id/action_misCitasFragment_to_detalleOtClienteFragment"
+            app:destination="@id/detalleOtClienteFragment" />
+        <action
+            android:id="@+id/action_misCitasFragment_to_directorioFragment"
+            app:destination="@id/directorioFragment" />
+    </fragment>
+
+    <!-- C8c Detalle cita cliente -->
+    <fragment
+        android:id="@+id/citaDetalleFragment"
+        android:name="com.dramos.pits360.ui.cliente.CitaDetalleFragment"
+        android:label="Detalle de cita">
+        <argument
+            android:name="citaId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_citaDetalleFragment_to_detalleOtClienteFragment"
+            app:destination="@id/detalleOtClienteFragment" />
+        <action
+            android:id="@+id/action_citaDetalleFragment_to_reservaPaso1Fragment"
+            app:destination="@id/reservaPaso1Fragment" />
+        <action
+            android:id="@+id/action_citaDetalleFragment_to_directorioFragment"
+            app:destination="@id/directorioFragment" />
+    </fragment>
+
+    <!-- C9 Detalle OT Cliente -->
+    <fragment
+        android:id="@+id/detalleOtClienteFragment"
+        android:name="com.dramos.pits360.ui.cliente.DetalleOtClienteFragment"
+        android:label="Detalle de Orden">
+        <argument
+            android:name="ordenId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- C10 Perfil Cliente -->
+    <fragment
+        android:id="@+id/perfilClienteFragment"
+        android:name="com.dramos.pits360.ui.cliente.PerfilClienteFragment"
+        android:label="Perfil" />
+
+    <!-- T1 Técnico Órdenes -->
+    <fragment
+        android:id="@+id/tecnicoOrdenesFragment"
+        android:name="com.dramos.pits360.ui.tecnico.TecnicoOrdenesFragment"
+        android:label="Órdenes">
+        <action
+            android:id="@+id/action_tecnicoOrdenesFragment_to_tecnicoDetalleOtFragment"
+            app:destination="@id/tecnicoDetalleOtFragment" />
+    </fragment>
+
+    <!-- T2 Técnico Detalle OT -->
+    <fragment
+        android:id="@+id/tecnicoDetalleOtFragment"
+        android:name="com.dramos.pits360.ui.tecnico.TecnicoDetalleOtFragment"
+        android:label="Detalle de Orden">
+        <argument
+            android:name="ordenId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- T3 Técnico Perfil -->
+    <fragment
+        android:id="@+id/tecnicoPerfilFragment"
+        android:name="com.dramos.pits360.ui.tecnico.TecnicoPerfilFragment"
+        android:label="Perfil" />
+
+    <!-- D1 Dashboard Admin -->
+    <fragment
+        android:id="@+id/dashboardAdminFragment"
+        android:name="com.dramos.pits360.ui.admin.DashboardAdminFragment"
+        android:label="Dashboard Admin">
+        <action
+            android:id="@+id/action_dashboardAdminFragment_to_solicitudesFragment"
+            app:destination="@id/solicitudesFragment" />
+        <action
+            android:id="@+id/action_dashboardAdminFragment_to_ordenesAdminFragment"
+            app:destination="@id/ordenesAdminFragment" />
+        <action
+            android:id="@+id/action_dashboardAdminFragment_to_tallerFormFragment"
+            app:destination="@id/tallerFormFragment" />
+        <action
+            android:id="@+id/action_dashboardAdminFragment_to_servicioFormFragment"
+            app:destination="@id/servicioFormFragment" />
+        <action
+            android:id="@+id/action_dashboardAdminFragment_to_tecnicoFormFragment"
+            app:destination="@id/tecnicoFormFragment" />
+        <action
+            android:id="@+id/action_dashboardAdminFragment_to_horarioTallerFragment"
+            app:destination="@id/horarioTallerFragment" />
+    </fragment>
+
+    <!-- D2 Solicitudes Admin -->
+    <fragment
+        android:id="@+id/solicitudesFragment"
+        android:name="com.dramos.pits360.ui.admin.SolicitudesFragment"
+        android:label="Solicitudes">
+        <action
+            android:id="@+id/action_solicitudesFragment_to_dashboardAdminFragment"
+            app:destination="@id/dashboardAdminFragment" />
+        <action
+            android:id="@+id/action_solicitudesFragment_to_ordenesAdminFragment"
+            app:destination="@id/ordenesAdminFragment" />
+    </fragment>
+
+    <!-- D3 Órdenes Admin -->
+    <fragment
+        android:id="@+id/ordenesAdminFragment"
+        android:name="com.dramos.pits360.ui.admin.OrdenesAdminFragment"
+        android:label="Órdenes Admin">
+        <action
+            android:id="@+id/action_ordenesAdminFragment_to_detalleOtAdminFragment"
+            app:destination="@id/detalleOtAdminFragment" />
+        <action
+            android:id="@+id/action_ordenesAdminFragment_to_dashboardAdminFragment"
+            app:destination="@id/dashboardAdminFragment" />
+        <action
+            android:id="@+id/action_ordenesAdminFragment_to_solicitudesFragment"
+            app:destination="@id/solicitudesFragment" />
+    </fragment>
+
+    <!-- D4 Detalle OT Admin -->
+    <fragment
+        android:id="@+id/detalleOtAdminFragment"
+        android:name="com.dramos.pits360.ui.admin.DetalleOtAdminFragment"
+        android:label="Detalle OT Admin">
+        <argument
+            android:name="ordenId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- D6 Catálogo Admin -->
+    <fragment
+        android:id="@+id/catalogoFragment"
+        android:name="com.dramos.pits360.ui.admin.CatalogoFragment"
+        android:label="Catálogo" />
+
+    <!-- D7 Configuración Admin -->
+    <fragment
+        android:id="@+id/configuracionFragment"
+        android:name="com.dramos.pits360.ui.admin.ConfiguracionFragment"
+        android:label="Configuración">
+        <action
+            android:id="@+id/action_configuracionFragment_to_tallerFormFragment"
+            app:destination="@id/tallerFormFragment" />
+        <action
+            android:id="@+id/action_configuracionFragment_to_servicioFormFragment"
+            app:destination="@id/servicioFormFragment" />
+        <action
+            android:id="@+id/action_configuracionFragment_to_tecnicoFormFragment"
+            app:destination="@id/tecnicoFormFragment" />
+        <action
+            android:id="@+id/action_configuracionFragment_to_horarioTallerFragment"
+            app:destination="@id/horarioTallerFragment" />
+    </fragment>
+
+    <!-- D8 Perfil Admin -->
+    <fragment
+        android:id="@+id/perfilAdminFragment"
+        android:name="com.dramos.pits360.ui.admin.PerfilAdminFragment"
+        android:label="Mi Perfil" />
+
+    <!-- Tecnicos del admin (drawer): lista + alta -->
+    <fragment
+        android:id="@+id/tecnicosAdminFragment"
+        android:name="com.dramos.pits360.ui.admin.TecnicosAdminFragment"
+        android:label="@string/cat_tecnicos">
+        <action
+            android:id="@+id/action_tecnicosAdminFragment_to_tecnicoFormFragment"
+            app:destination="@id/tecnicoFormFragment" />
+    </fragment>
+
+    <!-- Administración global (solo super_admin): talleres y staff -->
+    <fragment
+        android:id="@+id/adminGlobalFragment"
+        android:name="com.dramos.pits360.ui.admin.AdminGlobalFragment"
+        android:label="@string/admin_global_title">
+        <action
+            android:id="@+id/action_adminGlobalFragment_to_tallerFormFragment"
+            app:destination="@id/tallerFormFragment" />
+        <action
+            android:id="@+id/action_adminGlobalFragment_to_staffFormFragment"
+            app:destination="@id/staffFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/staffFormFragment"
+        android:name="com.dramos.pits360.ui.admin.StaffFormFragment"
+        android:label="@string/staff_nuevo">
+        <argument
+            android:name="staffId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="rol"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <!-- Catálogo admin: formularios -->
+    <fragment
+        android:id="@+id/tallerFormFragment"
+        android:name="com.dramos.pits360.ui.admin.TallerFormFragment"
+        android:label="Taller">
+        <argument
+            android:name="tallerId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/servicioFormFragment"
+        android:name="com.dramos.pits360.ui.admin.ServicioFormFragment"
+        android:label="Servicio">
+        <argument
+            android:name="tallerId"
+            app:argType="string" />
+        <argument
+            android:name="servicioId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tecnicoFormFragment"
+        android:name="com.dramos.pits360.ui.admin.TecnicoFormFragment"
+        android:label="Técnico">
+        <argument
+            android:name="tallerId"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+        <argument
+            android:name="tecnicoId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/horarioTallerFragment"
+        android:name="com.dramos.pits360.ui.admin.HorarioTallerFragment"
+        android:label="Horarios">
+        <argument
+            android:name="tallerId"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/dashboardAdminFragment" android:icon="@drawable/ic_home" android:title="Dashboard" />
+    <item android:id="@id/solicitudesFragment" android:icon="@drawable/ic_inbox" android:title="Solicitudes" />
+    <item android:id="@id/ordenesAdminFragment" android:icon="@drawable/ic_build" android:title="Ordenes" />
+    <item android:id="@id/catalogoFragment" android:icon="@drawable/ic_calendar_month" android:title="Catálogo" />
+    <item android:id="@id/tecnicosAdminFragment" android:icon="@drawable/ic_person" android:title="@string/cat_tecnicos" />
+    <item android:id="@id/adminGlobalFragment" android:icon="@drawable/ic_shield" android:title="@string/admin_global_title" />
+    <item android:id="@id/configuracionFragment" android:icon="@drawable/ic_settings" android:title="@string/adm7_title" />
+    <item android:id="@id/perfilAdminFragment" android:icon="@drawable/ic_person" android:title="@string/perfil_title" />
+    <item android:id="@+id/nav_tema" android:icon="@drawable/ic_settings" android:title="Tema oscuro" />
+    <item android:id="@+id/menu_cerrar_sesion" android:icon="@drawable/ic_logout" android:title="@string/perfil_cerrar_sesion" />
+</menu>
